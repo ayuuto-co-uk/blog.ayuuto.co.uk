@@ -1,0 +1,17 @@
+.agents/
+.claude/
+.cloudflare/
+.ignore/
+.wrangler/
+dist/
+node_modules/
+public/
+resources/
+test/
+content.bak/
+layouts/
+*.lock
+bun.lock
+yarn.lock
+package-lock.json
+skills-lock.json

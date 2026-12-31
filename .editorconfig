@@ -1,0 +1,33 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 4
+indent_style = tab
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Hooks
+[**/{.hooks,.husky,.vite-hooks}/*]
+indent_size = 2
+indent_style = space
+
+# Hook Exceptions
+[**/{.hooks,.husky,.vite-hooks}/{*.*,[Jj][Aa][Kk][Ee][Ff][Ii][Ll][Ee],[Rr][Ee][Aa][Dd][Mm][Ee]}]
+indent_size = 4
+indent_style = tab
+
+# Markdown
+[{*.livemd,*.markdown,*.md,*.mdown,*.mdwn,*.mdx,*.mkd,*.mkdn,*.mkdown,*.ronn,*.scd,*.workbook,contents.lr,README}]
+indent_style = space
+
+# Shell
+[{.bash_aliases,.bash_functions,.bash_logout,.bash_profile,.bashrc,.envrc,.profile,.xinitrc,.xsession,.zlogin,.zlogout,.zprofile,.zshenv,.zshrc,*.bash,*.bats,*.command,*.ebuild,*.eclass,*.sbatch,*.sh,*.sh.in,*.slurm,*.tmux,*.tool,*.zsh,*.zsh-theme,APKBUILD,bash_aliases,bash_logout,bash_profile,bashrc,PKGBUILD,xinitrc,xsession,zlogin,zlogout,zprofile,zshenv,zshrc}]
+indent_size = 2
+indent_style = space
+
+# YAML
+[{.clang-format,.clang-tidy,.clangd,.gemrc,.lintstagedrc,.prettierrc,.releaserc,.stylelintrc,*.mir,*.reek,*.rviz,*.sublime-syntax,*.syntax,*.yaml,*.yaml-tmlanguage,*.yaml.sed,*.yml,*.yml.mysql,CITATION.cff,glide.lock,pixi.lock}]
+indent_size = 2
+indent_style = space

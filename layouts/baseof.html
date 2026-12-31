@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  {{- with .Description }}
+  <meta name="description" content="{{ . }}">
+  {{- end }}
+  <meta name="theme-color" content="#418FDE">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  {{- with .Description }}
+  <meta property="og:description" content="{{ . }}">
+  {{- end }}
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{- $ogImage := "brand/ayuuto-og-banner.png" | absURL -}}
+  {{- with .Params.cover -}}
+    {{- $ogImage = . | absURL -}}
+  {{- end }}
+  <meta property="og:image" content="{{ $ogImage }}">
+  <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="48x48">
+  <link rel="icon" href="{{ "brand/ayuuto-favicon.svg" | relURL }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ "brand/ayuuto-web-apple-touch-180.png" | relURL }}">
+  <link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "ayuuto-theme.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "blog.css" | relURL }}">
+
+  <script defer src="https://app.pagescms.org/api/site-preview.js" data-project="v1.ovnPOEQvf1jfBkgAErbeosDuVpfJoCrKBw2S-2zgNjoBXPSWoQiszxxvEHBCmP_cMkJKp5DOOOmr2DNq7Zn08Si8Gw">
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }}">
+      <img class="brand-mark" src="{{ "brand/ayuuto-icon-universal.svg" | relURL }}" alt="" width="36" height="36">
+      <span class="brand-wordmark">Ayuut<span class="brand-accent">o</span></span>
+      <span class="brand-badge">Blog</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="https://ayuuto.co.uk">ayuuto.co.uk</a>
+    </nav>
+  </header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer class="site-footer">
+    <p>&copy; {{ now.Year }} <a href="https://ayuuto.co.uk">Ayuuto</a> · Community Rotating Savings</p>
+  </footer>
+</body>
+</html>

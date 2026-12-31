@@ -1,0 +1,31 @@
+{
+	"dependencies": {
+		"@cloudflare/worker-bundler": "^0.2.8",
+		"@cloudflare/workers-types": "^5.20261229.1",
+		"wrangler": "^4.177.0"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@typescript/native": "npm:typescript@^7.1.2",
+		"cf": "^1.4.0",
+		"eslint": "^10.17.0",
+		"eslint-config-prettier": "^10.3.0",
+		"prettier": "^3.10.3",
+		"typescript": "^7.0.2",
+		"typescript-eslint": "^8.79.0"
+	},
+	"scripts": {
+		"build": "cf build",
+		"deploy": "cf deploy --prebuilt",
+		"dev": "cf dev",
+		"check": "cf workers types",
+		"typecheck": "cf workers types",
+		"lint": "eslint .",
+		"format": "prettier --write .",
+		"format:check": "prettier --check ."
+	},
+	"type": "module",
+	"engines": {
+		"node": "^22.19.0 || ^24.11.0 || >=26.0.0"
+	}
+}

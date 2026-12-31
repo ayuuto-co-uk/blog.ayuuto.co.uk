@@ -1,0 +1,12 @@
+{
+	"useTabs": true,
+	"singleQuote": false,
+	"semi": true,
+	"trailingComma": "all",
+	"bracketSpacing": true,
+	"tabWidth": 4,
+	"quoteProps": "consistent",
+	"arrowParens": "always",
+	"printWidth": 120,
+	"bracketSameLine": true
+}

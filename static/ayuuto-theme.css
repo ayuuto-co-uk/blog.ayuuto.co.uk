@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root,
+[data-theme="light"] {
+	--font-brand: "Space Grotesk", system-ui, -apple-system, sans-serif;
+
+	/* Core Somali Flag Palette */
+	--ayuuto-somali-blue: #418fde;
+	--ayuuto-white: #ffffff;
+
+	/* Light Mode Semantic Tokens */
+	--color-primary: #418fde;
+	--color-on-primary: #ffffff;
+	--color-primary-text: #1b5ea8;
+	--color-primary-container: #ebf4fd;
+	--color-on-primary-container: #0b2545;
+
+	--color-bg: #ffffff;
+	--color-surface: #f5f9fe;
+	--color-surface-elevated: #e8f1fc;
+	--color-text-primary: #0b1f3a;
+	--color-text-secondary: #4a6382;
+	--color-border: #d4e4f7;
+
+	--color-success: #15803d;
+	--color-warning: #b45309;
+	--color-error: #dc2626;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--color-primary: #418fde;
+		--color-on-primary: #ffffff;
+		--color-primary-text: #73b3f2;
+		--color-primary-container: #133458;
+		--color-on-primary-container: #d6e9fc;
+
+		--color-bg: #0b1622;
+		--color-surface: #122234;
+		--color-surface-elevated: #1a2f46;
+		--color-text-primary: #ffffff;
+		--color-text-secondary: #a7c0dc;
+		--color-border: #243b55;
+
+		--color-success: #4ade80;
+		--color-warning: #fbbf24;
+		--color-error: #f87171;
+	}
+}
+
+[data-theme="dark"] {
+	--color-primary: #418fde;
+	--color-on-primary: #ffffff;
+	--color-primary-text: #73b3f2;
+	--color-primary-container: #133458;
+	--color-on-primary-container: #d6e9fc;
+
+	--color-bg: #0b1622;
+	--color-surface: #122234;
+	--color-surface-elevated: #1a2f46;
+	--color-text-primary: #ffffff;
+	--color-text-secondary: #a7c0dc;
+	--color-border: #243b55;
+
+	--color-success: #4ade80;
+	--color-warning: #fbbf24;
+	--color-error: #f87171;
+}
+
+body {
+	font-family: var(--font-brand);
+	background-color: var(--color-bg);
+	color: var(--color-text-primary);
+	margin: 0;
+}

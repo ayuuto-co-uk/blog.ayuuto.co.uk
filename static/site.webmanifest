@@ -1,0 +1,22 @@
+{
+	"name": "Ayuuto Blog — Community Rotating Savings",
+	"short_name": "Ayuuto Blog",
+	"description": "Stories, updates, and guides from Ayuuto — community-based rotating savings (Hagbad / ROSCA).",
+	"theme_color": "#418FDE",
+	"background_color": "#FFFFFF",
+	"display": "standalone",
+	"icons": [
+		{
+			"src": "/brand/ayuuto-web-pwa-192.png",
+			"sizes": "192x192",
+			"type": "image/png",
+			"purpose": "any maskable"
+		},
+		{
+			"src": "/brand/ayuuto-web-pwa-512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "any maskable"
+		}
+	]
+}
