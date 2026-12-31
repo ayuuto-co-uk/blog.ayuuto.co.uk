@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "pages-cms": {
+      "commit": "2ac46ee20bc1b3e4e0b9ba8197b02377a54ad5fe",
+      "computedHash": "0a4f8d0c2c1760f32794102109a7a2447833e730011b8caeffbbd071a3ff84c5",
+      "skillPath": "skills/pages-cms/SKILL.md",
+      "source": "hunvreus/pagescms",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
